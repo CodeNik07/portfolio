@@ -1,251 +1,602 @@
 <!DOCTYPE html>
 <html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Nikunj Jadav</title>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+			integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+			crossorigin="anonymous"
+			referrerpolicy="no-referrer"
+		/>
+		<link rel="stylesheet" href="./output.css" />
+	</head>
+	<body class="bg-black">
+		<!-- Header Start -->
+		<header class="fixed bg-black w-full h-16 flex-h-center p-2">
+			<nav class="w-[90%] flex-between">
+				<div class="text-2xl text-primary font-bold">
+					<span>&lt;NJ/&gt;</span>
+				</div>
+				<!-- Mobile menu hamburger -->
+				<button class="text-white text-2xl md:hidden" id="drop_down_btn">
+					<i class="fa-solid fa-bars"></i>
+				</button>
+				<!-- Mobile menu hamburger -->
+				<div class="hidden md:flex md:justify-center md:items-center md:gap-4">
+					<div class="text-white">
+						<ul class="flex-h-center gap-4">
+							<li class="nav-list"><a href="#home">Home</a></li>
+							<li class="nav-list"> <a href="#about">About</a> </li>
+							<li class="nav-list"><a href="#skills">Skills</a></li>
+							<li class="nav-list"><a href="#projects">Projects</a></li>
+							<li class="nav-list"><a href="#experience">Experience</a></li>
+							<li class="nav-list"><a href="#contact">Contact</a></li>
+						</ul>
+					</div>
+					<div class="flex-h-center gap-4">
+						<!-- <div
+							class="text-primary flex justify-center items-center p-3 rounded-full hover:bg-primary hover:text-white cursor-pointer"
+						>
+							<i class="fa-solid fa-moon"></i>
+						</div> -->
+						<div>
+							<button class="cta-btn cta-btn-primary">Download CV</button>
+						</div>
+					</div>
+				</div>
+			</nav>
+		</header>
+		<!-- Mobile menu drop-down -->
+		<div
+			class="fixed top-16 flex justify-center items-center bg-black w-full md:hidden px-2 h-0 overflow-hidden"
+			id="ph_drop_down"
+		>
+			<div class="w-[90%] flex flex-col justify-center items-start gap-4 z-10">
+				<ul class="flex flex-col items-start text-white gap-4">
+					<li class="nav-list"><a href="home">Home</a></li>
+					<li class="nav-list">About</li>
+					<li class="nav-list">Skills</li>
+					<li class="nav-list">Projects</li>
+					<li class="nav-list">Experience</li>
+					<li class="nav-list">Contact</li>
+				</ul>
 
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <base target="_blank">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <link href="style.css" rel="stylesheet" type="text/css">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
-        integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    <title>Nikunj Jadav | Portfolio</title>
-</head>
+				<div class="w-full flex flex-col items-start justify-start gap-2">
+					<!-- <div class="w-full flex justify-between items-center py-1 px-3">
+						<span class="text-white">Switch Theme</span>
+						<span
+							class="text-primary flex justify-center items-center p-3 rounded-full hover:bg-primary hover:text-white cursor-pointer"
+							><i class="fa-solid fa-moon"></i
+						></span>
+					</div> -->
+					<div class="w-full py-1 px-3">
+						<button class="w-full cta-btn cta-btn-primary">Download CV</button>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Mobile menu drop-down End -->
+		<!-- Header End -->
 
-<body>
-    <div class="cursor"></div>
-    <div id="container">
-        <nav>
-            <button id="day-night">
-                <i class="fas fa-sun"></i>
-            </button>
-        </nav>
+		<!-- Hero Section Start -->
+		<section
+			class="h-screen pt-16 text-white bg-gray-900 flex-h-center"
+			id="home"
+		>
+			<div class="w-[90%] flex flex-col items-start gap-8">
+				<div>
+					<span class="text-2xl md:text-3xl text-primary-dark"
+						>Hey there!, I'm-</span
+					><br />
+					<span class="text-6xl md:text-8xl font-bold">Nikunj Jadav.</span>
+				</div>
+				<div class="text-xl md:text-3xl">
+					<span>Software Engineer.</span>
+					<span class="text-gray-400">
+						A self-taught developer with an interest <br />
+						in Computer Science.
+					</span>
+				</div>
+				<div class="flex flex-col justify-start items-start gap-2 md:gap-4">
+					<div class="flex-h-center gap-2 md:gap-4">
+						<span class="text-primary text-xl md:text-2xl">
+							<i class="fa-solid fa-rocket"></i>
+						</span>
+						<span class="text-md md:text-lg text-gray-400">
+							Currently specializing in Full Stack Development (Angular &
+							Node.js)
+						</span>
+					</div>
+					<div class="flex-h-center gap-2 md:gap-4">
+						<span class="text-primary text-xl md:text-2xl">
+							<i class="fa-solid fa-bolt"></i>
+						</span>
+						<span class="text-md md:text-lg">
+							<span class="text-gray-400">Web Developer at </span
+							><span class="text-primary font-semibold"
+								>Upstair Technologies</span
+							>
+						</span>
+					</div>
+					<div class="flex-h-center gap-2 md:gap-4">
+						<span class="text-primary text-xl md:text-2xl">
+							<i class="fa-solid fa-location-dot"></i>
+						</span>
+						<span class="text-md md:text-lg text-gray-400">
+							Surat, Gujarat, India
+						</span>
+					</div>
+				</div>
+				<div class="flex-h-center gap-4">
+					<a
+						href=""
+						class="py-1 px-3 hover:bg-gray-800 rounded-lg flex-h-center gap-2"
+					>
+						<span>
+							<i class="fa-brands fa-github"></i>
+						</span>
+						<span>Github</span>
+					</a>
+					<a
+						href=""
+						class="py-1 px-3 hover:bg-gray-800 rounded-lg flex-h-center gap-2"
+					>
+						<span>
+							<i class="fa-brands fa-linkedin"></i>
+						</span>
+						<span>LinkedIn</span>
+					</a>
+					<a
+						href=""
+						class="py-1 px-3 hover:bg-gray-800 rounded-lg flex-h-center gap-2"
+					>
+						<span>
+							<i class="fa-solid fa-envelope"></i>
+						</span>
+						<span>Mail</span>
+					</a>
+				</div>
+			</div>
+		</section>
+		<!-- Hero Section End -->
 
-        <div id="contact-left">
-            <div id="contact-line"></div>
-            <div id="contact-left-links">
-                <a href="https://leetcode.com/u/CodeNik07/"><i class="fa fa-code" aria-hidden="true"></i></a>
-                <a href="https://www.linkedin.com/in/nikunj-jadav-8a174a24b/"><i class="fab fa-linkedin-in"></i></a>
-                <a href="mailto:nikunjjadav393@gmail.com"><i class="fas fa-envelope"></i></a>
-                <a href="https://github.com/CodeNik07"><i class="fab fa-github"></i></a>
-            </div>
-        </div>
+		<!-- ABout section start -->
+		<section
+			class="w-full h-fit py-24 flex-h-center text-white bg-gray-800"
+			id="about"
+		>
+			<div class="w-[90%] flex flex-col items-center gap-12">
+				<div class="text-center flex flex-col gap-8">
+					<h2 class="text-5xl text-primary font-semibold">About Me</h2>
+					<p class="text-lg text-gray-400 max-w-3xl">
+						Hello! I'm Nikunj, a driven Full Stack Developer with a strong
+						foundation in computer science and a knack for crafting efficient,
+						user-centric applications. My journey into tech is fueled by a
+						desire to learn, innovate, and contribute to projects that make a
+						difference. I thrive in collaborative environments and am always
+						excited to tackle new challenges.
+					</p>
+				</div>
+				<div class="flex flex-col gap-10">
+					<h2 class="text-center text-5xl text-primary font-semibold">
+						Education
+					</h2>
+					<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+						<div
+							class="w-full bg-[#1a1a2e] px-4 py-6 flex flex-col gap-3 rounded-lg hover:shadow-xl hover:shadow-primary hover:shadow-accent-1/20 transition-shadow duration-300"
+						>
+							<div class="text-xl flex justify-start items-center gap-2">
+								<span class="text-primary">
+									<i class="fa-solid fa-building-columns"></i>
+								</span>
+								<span>Gujarat Technological University</span>
+							</div>
+							<div class="flex flex-col items-start">
+								<span class="text-gray-400"
+									>Bachelor of Engineering in Computer Engineering</span
+								>
+								<span class="text-gray-400">Aug 2022 - May 2025</span>
+								<span class="text-primary">CGPA: 7.51/10</span>
+							</div>
+						</div>
+						<div
+							class="w-full bg-[#1a1a2e] p-4 flex flex-col gap-3 rounded-lg hover:shadow-xl hover:shadow-primary hover:shadow-accent-1/20 transition-shadow duration-300"
+						>
+							<div class="text-xl flex justify-start items-center gap-2">
+								<span class="text-primary">
+									<i class="fa-solid fa-building-columns"></i>
+								</span>
+								<span>MSBTE</span>
+							</div>
+							<div class="flex flex-col items-start">
+								<span class="text-gray-400"
+									>Diploma in Computer Engineering</span
+								>
+								<span class="text-gray-400">Aug 2019 - Jul 2022</span>
+								<span class="text-primary">Percentage: 88.63%</span>
+							</div>
+						</div>
+						<div
+							class="w-full bg-[#1a1a2e] p-4 flex flex-col gap-3 rounded-lg hover:shadow-xl hover:shadow-primary hover:shadow-accent-1/20 transition-shadow duration-300"
+						>
+							<div class="text-xl flex justify-start items-center gap-2">
+								<span class="text-primary">
+									<i class="fa-solid fa-building-columns"></i>
+								</span>
+								<span>Saraswati Vidya Mandir</span>
+							</div>
+							<div class="flex flex-col items-start">
+								<span class="text-gray-400">Class 10th SSC</span>
+								<span class="text-gray-400">Apr 2018 - May 2019</span>
+								<span class="text-primary">Percentage: 75%</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- ABout section end -->
 
-        <main>
-            <div id="about" class="block">
-                <div class="heading" id="heading--main"></div>
-                <p>
-                    <span style="font-size: 2rem;">👋</span> Hey I am <span style="color: green;">nikunj</span>!!
-                    <br>I am currently a fourth year undergrad pursuing Bachelor of Engineering in Computer Engineering
-                    from Gujarat Technological University
-                    <!-- add info -->
-                </p>
-            </div>
+		<!-- Skills section start -->
+		<section
+			class="w-full h-fit py-24 flex-h-center text-white bg-gray-900"
+			id="skills"
+		>
+			<div class="w-[90%] flex flex-col items-center justify-center gap-6">
+				<div>
+					<h2 class="text-5xl text-primary font-semibold">Skills</h2>
+				</div>
+				<div>
+					<p class="text-lg text-center text-gray-400 max-w-3xl">
+						The skills, tools and technologies I am really good at
+					</p>
+				</div>
+				<div class="grid grid-cols-3 md:grid-cols-5 lg:grid-cols-8 gap-6">
+					<div class="flex flex-col justify-center items-center gap-1 p-4">
+						<span>
+							<img src="./ass/icons/html.svg" alt="html" class="w-12" />
+						</span>
+						<span class="text-md text-gray-400">HTML5</span>
+					</div>
+					<div class="flex flex-col justify-center items-center gap-1 p-4">
+						<span>
+							<img src="./ass/css.svg" alt="html" class="w-12" />
+						</span>
+						<span class="text-md text-gray-400">CSS3</span>
+					</div>
+					<div class="flex flex-col justify-center items-center gap-1 p-4">
+						<span>
+							<img src="./ass/javascript.svg" alt="html" class="w-12" />
+						</span>
+						<span class="text-md text-gray-400">JavaScript</span>
+					</div>
+					<div class="flex flex-col justify-center items-center gap-1 p-4">
+						<span>
+							<img src="./ass/react.svg" alt="html" class="w-12" />
+						</span>
+						<span class="text-md text-gray-400">React</span>
+					</div>
+					<div class="flex flex-col justify-center items-center gap-1 p-4">
+						<span>
+							<img src="./ass/angular.svg" alt="html" class="w-12" />
+						</span>
+						<span class="text-md text-gray-400">Angular</span>
+					</div>
+					<div class="flex flex-col justify-center items-center gap-1 p-4">
+						<span>
+							<img src="./ass/tailwind.svg" alt="html" class="w-12" />
+						</span>
+						<span class="text-md text-gray-400 text-center">Tailwind Css</span>
+					</div>
+					<div class="flex flex-col justify-center items-center gap-1 p-4">
+						<span>
+							<img src="./ass/icons/nodejs.svg" alt="html" class="w-12" />
+						</span>
+						<span class="text-md text-gray-400 text-center">Node Js</span>
+					</div>
+					<div class="flex flex-col justify-center items-center gap-1 p-4">
+						<span>
+							<img
+								src="./ass/express.svg"
+								alt="html"
+								class="w-12 bg-white px-1 rounded-md"
+							/>
+						</span>
+						<span class="text-md text-gray-400 text-center">Express Js</span>
+					</div>
+					<div class="flex flex-col justify-center items-center gap-1 p-4">
+						<span>
+							<img src="./ass/java.svg" alt="java" class="w-12" />
+						</span>
+						<span class="text-md text-gray-400 text-center">Java</span>
+					</div>
+					<div class="flex flex-col justify-center items-center gap-1 p-4">
+						<span>
+							<img src="./ass/spring.svg" alt="spring" class="w-12" />
+						</span>
+						<span class="text-md text-gray-400 text-center">Spring</span>
+					</div>
+					<div class="flex flex-col justify-center items-center gap-1 p-4">
+						<span>
+							<img src="./ass/php.svg" alt="php" class="w-12 rounded-md" />
+						</span>
+						<span class="text-md text-gray-400 text-center">PHP</span>
+					</div>
+					<div class="flex flex-col justify-center items-center gap-1 p-4">
+						<span>
+							<img src="./ass/mysql.svg" alt="mysql" class="w-12" />
+						</span>
+						<span class="text-md text-gray-400 text-center">MySQL</span>
+					</div>
+					<div class="flex flex-col justify-center items-center gap-1 p-4">
+						<span>
+							<img src="./ass/icons/mongo.svg" alt="mongodb" class="w-12" />
+						</span>
+						<span class="text-md text-gray-400 text-center">MongoDB</span>
+					</div>
+					<div class="flex flex-col justify-center items-center gap-1 p-4">
+						<span>
+							<img src="./ass/github.svg" alt="github" class="w-8 bg-white" />
+						</span>
+						<span class="text-md text-gray-400 text-center">Github</span>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Skills section End -->
 
-            <div id="skills" class="block" data-aos="slide-up" data-aos-duration="1200"
-                data-aos-easing="ease-in-out-back">
-                <div class="heading" id="skill--heading">SKILLS</div>
-                <div class="skill-blocks-all">
-                    <div class="skill-block">
-                        <span class="skill-block-heading">HTML5</span>
-                        <div class="skill-line">
-                            <div id="skill-line-html5"></div>
-                            <span>80%</span>
-                        </div>
-                    </div>
-                    <div class="skill-block">
-                        <span class="skill-block-heading">CSS3</span>
-                        <div class="skill-line">
-                            <div id="skill-line-css3"></div>
-                            <span>70%</span>
-                        </div>
-                    </div>
-                    <div class="skill-block">
-                        <span class="skill-block-heading">TAILWIND CSS</span>
-                        <div class="skill-line">
-                            <div id="skill-line-tailwind"></div>
-                            <span>60%</span>
-                        </div>
-                    </div>
-                    <div class="skill-block">
-                        <span class="skill-block-heading">BOOTSTRAP</span>
-                        <div class="skill-line">
-                            <div id="skill-line-bootstrap"></div>
-                            <span>50%</span>
-                        </div>
-                    </div>
-                    <div class="skill-block">
-                        <span class="skill-block-heading">JAVASCRIPT</span>
-                        <div class="skill-line">
-                            <div id="skill-line-javascript"></div>
-                            <span>70%</span>
-                        </div>
-                    </div>
-                    <div class="skill-block">
-                        <span class="skill-block-heading">REACT</span>
-                        <div class="skill-line">
-                            <div id="skill-line-react"></div>
-                            <span>60%</span>
-                        </div>
-                    </div>
-                    <div class="skill-block">
-                        <span class="skill-block-heading">Java</span>
-                        <div class="skill-line">
-                            <div id="skill-line-java"></div>
-                            <span>60%</span>
-                        </div>
-                    </div>
-                    <div class="skill-block">
-                        <span class="skill-block-heading">C++</span>
-                        <div class="skill-line">
-                            <div id="skill-line-c"></div>
-                            <span>60%</span>
-                        </div>
-                    </div>
-                    <div class="skill-block">
-                        <span class="skill-block-heading">SQL</span>
-                        <div class="skill-line">
-                            <div id="skill-line-mysql"></div>
-                            <span>70%</span>
-                        </div>
-                    </div>
-                    <div class="skill-block">
-                        <span class="skill-block-heading">MongoDB</span>
-                        <div class="skill-line">
-                            <div id="skill-line-mongo"></div>
-                            <span>50%</span>
-                        </div>
-                    </div>
-                    <div class="skill-block">
-                        <span class="skill-block-heading">Python</span>
-                        <div class="skill-line">
-                            <div id="skill-line-python"></div>
-                            <span>60%</span>
-                        </div>
-                    </div>
+		<!-- Experience section start -->
+		<section
+			class="w-full h-fit py-24 flex-h-center text-white bg-gray-800"
+			id="experience"
+		>
+			<div class="w-[90%] flex flex-col items-center justify-center gap-8">
+				<div>
+					<h2 class="text-5xl text-primary font-semibold">Experience</h2>
+				</div>
+				<div class="w-full">
+					<div class="grid grid-cols-12 gap-4">
+						<div class="col-span-1 md:hidden"></div>
+						<div class="col-span-1 flex flex-col items-end justify-start">
+							<span
+								class="text-xl text-primary p-2 border rounded-full flex items-center justify-center"
+							>
+								<i class="fa-solid fa-briefcase"></i>
+							</span>
+						</div>
+						<div
+							class="col-span-10 md:col-span-11 bg-[#1a1a2e] py-4 px-6 flex flex-col gap-4 rounded-md hover:shadow-lg hover:shadow-primary hover:shadow-accent-1/20 transition-shadow duration-300"
+						>
+							<div
+								class="flex flex-col md:flex-row justify-between md:items-center"
+							>
+								<h2 class="text-xl text-primary font-semibold">
+									Software Development Intern
+								</h2>
+								<span class="text-gray-400">Jan 2025 - Apr 2025</span>
+							</div>
+							<div>
+								<h3 class="text-[#e64c6a] font-semibold">Celaeno Technology</h3>
+							</div>
+							<div class="px-6">
+								<ul class="list-disc text-gray-400">
+									<li>
+										Developed and optimized a client and project management
+										system.
+									</li>
+									<li>
+										Implemented authentication, CRUD operations, task
+										management, document handling, and reusable project
+										templates.
+									</li>
+									<li>
+										Improved efficiency, streamlined workflows, and enhanced
+										user experience by enabling seamless client, project, and
+										task management.
+									</li>
+									<li>
+										Utilized HTML, CSS, JavaScript, PHP, MySQL, and Git for
+										development, adhering to best coding practices.
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Experience section End -->
 
-                    <div class="skill-block">
-                        <span class="skill-block-heading">PHP</span>
-                        <div class="skill-line">
-                            <div id="skill-line-php"></div>
-                            <span>50%</span>
-                        </div>
-                    </div>
+		<!-- Projects section Start -->
+		<section
+			class="w-full h-fit py-24 flex-h-center text-white bg-gray-900"
+			id="projects"
+		>
+			<div class="w-[90%] flex flex-col items-center justify-center gap-8">
+				<div>
+					<h2 class="text-5xl text-primary font-semibold">Projects</h2>
+				</div>
+				<div
+					class="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+				>
+					<div class="max-w-96 py-4 px-6 bg-gray-800 flex flex-col gap-6">
+						<div class="flex justify-between items-center gap-4">
+							<h2 class="text-lg text-primary font-semibold">
+								Smart Contact Manager
+							</h2>
+							<span>
+								<img src="./ass/java.svg" alt="html" class="w-6" />
+							</span>
+						</div>
+						<div class="px-6">
+							<ul class="list-disc text-gray-400">
+								<li>
+									Developed full-stack web application using Java, Spring Boot,
+									and Thymeleaf for secure contact management with MySQL
+									database.
+								</li>
+								<li>
+									Implemented user authentication via email, Google, and GitHub
+									using Spring Security, enhancing access control.
+								</li>
+								<li>
+									Built responsive frontend and RESTful APIs to support contact
+									CRUD operations and filtering by name or parameters, improving
+									retrieval time by 30%.
+								</li>
+								<li>
+									Ensured code quality with Git version control and Postman API
+									testing, achieving 25% higher user adoption.
+								</li>
+							</ul>
+						</div>
+						<div class="flex flex-col gap-2">
+							<h3 class="text-gray-50 font-semibold">Tech Stack:</h3>
+							<div class="flex items-center justify-start flex-wrap gap-3">
+								<span class="bg-gray-900 py-1 px-3 rounded-full">Java</span>
+								<span class="bg-gray-900 py-1 px-3 rounded-full"
+									>Thymeleaf</span
+								>
+								<span class="bg-gray-900 py-1 px-3 rounded-full">Spring</span>
+								<span class="bg-gray-900 py-1 px-3 rounded-full"
+									>Hibernate</span
+								>
+								<span class="bg-gray-900 py-1 px-3 rounded-full">Mysql</span>
+							</div>
+						</div>
+					</div>
+					<div class="max-w-96 py-4 px-6 bg-gray-800 flex flex-col gap-6">
+						<div class="flex justify-between items-center gap-4">
+							<h2 class="text-lg text-primary font-semibold">WorkSphere</h2>
+							<span>
+								<img src="./ass/react.svg" alt="html" class="w-6" />
+							</span>
+						</div>
+						<div class="px-6">
+							<ul class="list-disc text-gray-400">
+								<li>
+									Built a scalable project management platform with Node.js,
+									MongoDB, React, and TypeScript for workspace management,
+									project tracking, and task collaboration.
+								</li>
+								<li>
+									Integrated Google OAuth, role-based permissions (Owner, Admin,
+									Member), and secure cookie-based session management.
+								</li>
+								<li>
+									Developed task CRUD, filters (status, priority, assignee),
+									analytics dashboard, and pagination for efficient data
+									handling.
+								</li>
+								<li>
+									Used TailwindCSS and Vite.js for a modern, responsive UI.
+								</li>
+							</ul>
+						</div>
+						<div class="flex flex-col gap-2">
+							<h3 class="text-gray-50 font-semibold">Tech Stack:</h3>
+							<div class="flex items-center justify-start flex-wrap gap-3">
+								<span class="bg-gray-900 py-1 px-3 rounded-full">React</span>
+								<span class="bg-gray-900 py-1 px-3 rounded-full">Node</span>
+								<span class="bg-gray-900 py-1 px-3 rounded-full">Express</span>
+								<span class="bg-gray-900 py-1 px-3 rounded-full">MongoDB</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Projects section End -->
 
+		<!-- Contact section Start -->
+		<section
+			class="w-full h-fit py-24 flex-h-center text-white bg-gray-800"
+			id="contact"
+		>
+			<div class="w-[90%] flex flex-col items-center justify-center gap-8">
+				<div>
+					<h2 class="text-5xl text-primary font-semibold">Get In Touch</h2>
+				</div>
+				<div>
+					<p class="text-gray-400 max-w-96 text-center">
+						What’s next? Feel free to reach out to me if you're looking for a
+						developer, have a query, or simply want to connect.
+					</p>
+				</div>
+				<div class="flex-h-center gap-2 text-lg">
+					<span>
+						<i class="fa-solid fa-envelope"></i>
+					</span>
+					<p>nikunjjadav393@gmail.com</p>
+				</div>
+				<div class="flex-h-center gap-2 text-lg">
+					<span>
+						<i class="fa-solid fa-phone"></i>
+					</span>
+					<p>+91 9324538129</p>
+				</div>
+				<div class="flex-h-center gap-4">
+					<a
+						href=""
+						class="py-1 px-3 hover:bg-gray-900 rounded-lg flex-h-center gap-2"
+					>
+						<span>
+							<i class="fa-brands fa-github"></i>
+						</span>
+						<span>Github</span>
+					</a>
+					<a
+						href=""
+						class="py-1 px-3 hover:bg-gray-900 rounded-lg flex-h-center gap-2"
+					>
+						<span>
+							<i class="fa-brands fa-linkedin"></i>
+						</span>
+						<span>LinkedIn</span>
+					</a>
+					<a
+						href=""
+						class="py-1 px-3 hover:bg-gray-900 rounded-lg flex-h-center gap-2"
+					>
+						<span>
+							<i class="fa-solid fa-envelope"></i>
+						</span>
+						<span>Mail</span>
+					</a>
+				</div>
+			</div>
+		</section>
+		<!-- Contact section End -->
 
+		<!-- footer section Start -->
+		<section
+			class="w-full h-fit py-4 flex-h-center text-white bg-gray-900"
+			id="contact"
+		>
+			<div class="w-[90%] flex flex-col items-center justify-center gap-1">
+				<div>
+					<p class="text-gray-400 max-w-96 text-center">
+						Designed & Built with
+						<span
+							><i class="fa-solid fa-heart" style="color: #fa0000"></i
+						></span>
+						by Nikunj Jadav
+					</p>
+				</div>
+				<div class="text-gray-400 max-w-96 text-center" id="rights_clhj">
+				</div>
+			</div>
+		</section>
+		<!-- footer section End -->
 
-                    <div class="skill-block">
-                        <span class="skill-block-heading">Git</span>
-                        <div class="skill-line">
-                            <div id="skill-line-git"></div>
-                            <span>60%</span>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-            <div id="edu" class="block" data-aos="slide-up" data-aos-duration="1000" data-aos-easing="ease-in-out-back">
-                <div class="heading">EDUCATION</div>
-                <div class="edu-block-main">
-                    <div class="edu-block-sub">
-                        <div class="edu-block" data-aos="flip-down">
-                            <span class="edu-block-heading">B.E. in Computer Engineering </span>
-                            <p>
-                                Government Engineering College Modasa<br>
-                                CGPA 6.43 (up till sem VI)
-                            </p>
-                        </div>
-                        <div class="edu-block" data-aos="flip-down">
-                            <span class="edu-block-heading">Diploma in Computer Engineering</span>
-                            <p>
-                                Maharashtra State Board of Technical Education<br>
-                                Diploma : [2022] 89.56%
-                            </p>
-                        </div>
-                        <div class="edu-block" data-aos="flip-down">
-                            <span class="edu-block-heading">Secondary</span>
-                            <p>
-                                Sarasvati Vidhya Mandir<br>
-                                SSC : [2019] 75%
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div id="project" class="block">
-                <div class="heading">PROJECT</div>
-                <div id="project-all">
-                    <div class="project-block project-block1" data-aos="slide-left" data-aos-easing="ease-in-out">
-                        <img src="images/Trackly.PNG" alt="crowdfunding-landing-page">
-                        <div class="project-block-cont">
-                            <span class="project-block-heading">Trackly - Task Management Tool</span>
-                            <div class="project-block-links-source">
-                                <a class="project-block-source" href="https://github.com/CodeNik07/trackly">source
-                                    code</a>
-                            </div>
-                            <div class="used-lang">
-                                <span class="label">HTML5</span>
-                                <span class="label">SCSS</span>
-                                <span class="label">JAVASCRIPT</span>
-                                <span class="label">REACT</span>
-                                <span class="label">BOOTSTRAP</span>
-                                <span class="label">NODEJS</span>
-                                <span class="label">MONGODB</span>
-                                <span class="label">EXPRESSJS</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-block project-block3" data-aos="slide-right" data-aos-easing="ease-in-out">
-                        <img src="images/MovieDB.PNG" alt="random-quote-generator">
-                        <div class="project-block-cont">
-                            <span class="project-block-heading">Movie-DB</span>
-                            <div class="project-block-links-source">
-                                <a class="project-block-source" href="https://github.com/CodeNik07/movie-db">source
-                                    code</a>
-                            </div>
-                            <div class="used-lang">
-                                <span class="label">HTML5</span>
-                                <span class="label">CSS</span>
-                                <span class="label">Tailwind CSS</span>
-                                <span class="label">JavaScript</span>
-                                <span class="label">React</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="block" id="contact">
-                <div class="heading">CONTACT</div>
-                <div data-aos="slide-right" data-aos-duration="1000" data-aos-easing="ease-in-out-back"
-                    id="contact-block">
-                    <h2>nikunjjadav393@gmail.com</h2>
-                </div>
-
-            </div>
-
-        </main>
-    </div>
-
-    <div id="contact-links">
-        <a href="https://leetcode.com/u/CodeNik07/"><i class="fa fa-code"></i></a>
-        <a href="https://www.linkedin.com/in/nikunj-jadav-8a174a24b/"><i class="fab fa-linkedin-in"></i></a>
-        <a href="mailto:nikunjjadav393@gmail.com"><i class="fas fa-envelope"></i></a>
-        <a href="https://github.com/CodeNik07"><i class="fab fa-github"></i></a>
-    </div>
-    <footer>
-        Made with ❤️ by Nikunj Jadav
-    </footer>
-    <script src="script.js"></script>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script>
-        AOS.init();
-    </script>
-</body>
-
+		<script
+			src="https://code.jquery.com/jquery-3.7.1.slim.js"
+			integrity="sha256-UgvvN8vBkgO0luPSUl2s8TIlOSYRoGFAX4jlCIm9Adc="
+			crossorigin="anonymous"
+		></script>
+		<script src="./app.js"></script>
+	</body>
 </html>
